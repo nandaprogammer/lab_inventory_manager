@@ -1,0 +1,51 @@
+[
+    {
+        "id": 1776215049,
+        "namabarang": "Router Wifi",
+        "foto": "https://png.pngtree.com/thumb_back/fh260/background/20230718/pngtree-d-rendered-white-background-showing-a-modern-wifi-router-with-illuminated-image_3903395.jpg",
+        "kategori": "jaringan",
+        "stok": "1"
+    },
+    {
+        "id": 1776215159,
+        "namabarang": "Monitor ",
+        "foto": "https://static.vecteezy.com/system/resources/thumbnails/027/290/517/small/television-sky-or-monitor-pc-landscape-isolated-on-white-background-photo.jpg",
+        "kategori": "komputer",
+        "stok": "5"
+    },
+    {
+        "id": 1776215463,
+        "namabarang": "Laptop Asus",
+        "foto": "https://img.freepik.com/free-photo/laptop-with-sun-background_1232-429.jpg?semt=ais_hybrid&w=740&q=80",
+        "kategori": "alat praktikum",
+        "stok": "40"
+    },
+    {
+        "id": 1776215532,
+        "namabarang": "Televisi 4K",
+        "foto": "https://www.shutterstock.com/image-photo/modern-tv-set-isolated-on-260nw-2548119265.jpg",
+        "kategori": "elektronik",
+        "stok": "2"
+    },
+    {
+        "id": 1776215645,
+        "namabarang": "Proyektor",
+        "foto": "https://sinar-mulia.co.id/wp-content/uploads/2024/10/in0012sl.jpg",
+        "kategori": "alat praktikum",
+        "stok": "1"
+    },
+    {
+        "id": 1776215901,
+        "namabarang": "Meja ",
+        "foto": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/MTA-178979570/no_brand_tempat_laptop_meja_laptop_portable_meja_laptop_aluminium_dengan_kipas_dan_mouse_pad_portable_meja_komputer_full03_cp4dy2xs.jpg",
+        "kategori": "dan lain lain",
+        "stok": "40"
+    },
+    {
+        "id": 1776215966,
+        "namabarang": "Kursi",
+        "foto": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/Simpati-Furniture_futura-405-merah-kursi-susun-12-pcs_full01.jpg",
+        "kategori": "dan lain lain",
+        "stok": "40"
+    }
+]
